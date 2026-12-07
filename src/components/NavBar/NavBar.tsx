@@ -1,5 +1,5 @@
 import styles from "./Navbar.module.css";
-import { Link } from "react-router-dom";
+import Link  from "@docusaurus/Link";
 
 export const Navbar = () => {
 	return (
