@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkvitessce_Link)?globalThis.webpackChunkvitessce_Link:globalThis.webpackChunkvitessce_Link=[]).push([[4708],{4708(e,s,i){i.d(s,{default:()=>c});var a=i(8749),r=i(9048);class c extends r.B{decodeBlock(e){return(0,a.i)(new Uint8Array(e)).buffer}}}}]);
